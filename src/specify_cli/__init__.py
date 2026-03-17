@@ -275,6 +275,13 @@ AGENT_CONFIG = {
         "install_url": "https://code.kimi.com/",
         "requires_cli": True,
     },
+    "junie": {
+        "name": "Junie CLI",
+        "folder": ".junie/",
+        "commands_subdir": "commands",
+        "install_url": "https://junie.jetbrains.com/",
+        "requires_cli": True,
+    },
     "trae": {
         "name": "Trae",
         "folder": ".trae/",

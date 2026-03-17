@@ -136,6 +136,12 @@ class CommandRegistrar:
             "args": "$ARGUMENTS",
             "extension": "/SKILL.md"
         },
+        "junie": {
+            "dir": ".junie/commands",
+            "format": "markdown",
+            "args": "$ARGUMENTS",
+            "extension": ".md"
+        },
         "trae": {
             "dir": ".trae/rules",
             "format": "markdown",
