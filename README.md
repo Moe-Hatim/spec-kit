@@ -96,6 +96,18 @@ uvx --from git+https://github.com/github/spec-kit.git specify init --here --ai c
 - Better tool management with `uv tool list`, `uv tool upgrade`, `uv tool uninstall`
 - Cleaner shell configuration
 
+#### Option 3: Enterprise / Air-Gapped Installation
+
+Download `specify-bundle-v*.zip` from the [releases page](https://github.com/github/spec-kit/releases/latest) — it contains the CLI wheel and all dependencies in one file (~2.5 MB):
+
+```bash
+unzip specify-bundle-v*.zip
+pip install --no-index --find-links=./specify-bundle/ specify-cli
+specify init my-project --ai claude --offline
+```
+
+See the [full air-gapped guide](./docs/installation.md#enterprise--air-gapped-installation) for details.
+
 ### 2. Establish project principles
 
 Launch your AI assistant in the project directory. The `/speckit.*` commands are available in the assistant.
