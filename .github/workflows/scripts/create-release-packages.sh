@@ -292,8 +292,8 @@ build_variant() {
       mkdir -p "$base_dir/.kimi/skills"
       create_kimi_skills "$base_dir/.kimi/skills" "$script" ;;
     trae)
-      mkdir -p "$base_dir/.trae/rules"
-      generate_commands trae md "\$ARGUMENTS" "$base_dir/.trae/rules" "$script" ;;
+      mkdir -p "$base_dir/.trae/commands"
+      generate_commands trae md "\$ARGUMENTS" "$base_dir/.trae/commands" "$script" ;;
     pi)
       mkdir -p "$base_dir/.pi/prompts"
       generate_commands pi md "\$ARGUMENTS" "$base_dir/.pi/prompts" "$script" ;;
